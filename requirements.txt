@@ -1,0 +1,24 @@
+# Core evaluation
+deepeval
+pandas
+scikit-learn
+openai
+
+# Model training & inference
+transformers
+torch
+accelerate
+peft
+trl
+bitsandbytes
+unsloth
+huggingface_hub
+sentencepiece
+protobuf
+
+# Data + utilities
+datasets
+gdown
+tqdm
+matplotlib
+wandb
